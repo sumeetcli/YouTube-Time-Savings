@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Time Savings",
+  "version": "1.0",
+  "description": "Shows a playback speed adjusted timestamp next to YouTube's native video timer.",
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/watch*"],
+      "js": ["content.js"]
+    }
+  ]
+}
