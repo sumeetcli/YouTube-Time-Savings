@@ -76,6 +76,7 @@
 
   // Setup extension and find the video tag
   function init() {
+    console.log('YT Time Savings: init() called');
     const el = document.querySelector('video');
     console.log('YT Time Savings: Video element found:', el);
     if (el) {
@@ -105,5 +106,13 @@
   document.addEventListener('yt-navigate-finish', () => {
     console.log('YT Time Savings: Navigation finished');
     setTimeout(init, 100);
+  });
+
+  // Re run init when the tab becomes visible again
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') {
+      console.log('YT Time Savings: Tab became visible');
+      init();
+    }
   });
 })();
