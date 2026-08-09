@@ -14,14 +14,11 @@ Example, a 60 minute video played at 2x:
 
 ## Screenshots
 
-### Normal speed (1x)
-![1x speed](screenshots/1x.png)
-
 ### High speed extremes (via Video Speed Controller)
 
 Works with any playbackRate, not just YouTube's built-in options. Tested down to 0.07x and up to 16x using the [Video Speed Controller](https://chromewebstore.google.com/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk) extension.
 
-![0.07x speed](screenshots/1.5x.png)
+![1.5x speed](screenshots/1.5x.png)
 ![16x speed](screenshots/16x.png)
 
 ## Install
